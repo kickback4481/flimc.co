@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLIMC | About Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="site-nav scrolled" id="navbar" style="background: rgba(255,255,255,0.95); box-shadow: 0 4px 20px rgba(0,0,0,0.05);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="FLIMC Logo">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="conditions.html">Conditions</a>
+                <div class="dropdown">
+                    <a href="therapies.html">Therapies <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem; margin-left: 2px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="therapies.html">IV Nutrition</a>
+                        <a href="eboo.html">EBOO</a>
+                        <a href="eboo2.html">EBO2</a>
+                        <a href="therapies.html">Ozone Therapy</a>
+                        <a href="therapies.html">UBI</a>
+                    </div>
+                </div>
+                <a href="wellness.html">Wellness</a>
+                <a href="about.html">About</a>
+            
+                <a href="mailto:Info@flimc.com" class="btn-primary mobile-btn">Request Consultation</a>
+            </nav>
+            <div class="menu-toggle" onclick="toggleMobileMenu(this)">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <a href="mailto:Info@flimc.com" class="btn-primary">Request Consultation</a>
+        </div>
+    </header>
+
+    <div style="height: 120px;"></div>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="title-glow">About <span class="text-gradient">FLIMC</span></h2>
+            </div>
+            
+            <div class="about-grid" style="margin-top: 4rem;">
+                <div class="animated-border-box fade-up floating">
+                    <div class="animated-border-inner about-img-wrap" style="height:100%;">
+                        <img src="doctor-photo.jpg" alt="Dr. John Monhollon">
+                    </div>
+                </div>
+                <div class="about-content fade-up">
+                    <h3>Dr. John Monhollon, MD — "Dr. M"</h3>
+                    <p>Dr. John Monhollon brings over 25 years of specialized experience in integrative and functional medicine to our practice. His philosophy centers around treating the whole person rather than just the symptoms.</p>
+                    <p>At Florida Integrative Medical Center (FLIMC), our mission is to empower patients to reclaim their health through advanced, science-based protocols combined with compassionate care.</p>
+                </div>
+            </div>
+
+            <!-- Patient Testimonials -->
+            <div class="section-header fade-up" style="margin-top: 8rem; margin-bottom: 3rem;">
+                <h2 class="title-glow">Patient <span class="text-gradient">Stories</span></h2>
+                <p style="color:var(--text-secondary); max-width: 600px; margin: 1rem auto 0; font-size: 1.1rem;">Real experiences from individuals who chose FLIMC for their health journey.</p>
+            </div>
+            
+            <div class="services-grid fade-up" style="grid-template-columns: repeat(2, 1fr); margin-bottom: 8rem;">
+                <div class="glass-panel" style="padding: 3rem;">
+                    <i class="fa-solid fa-quote-left" style="font-size: 2rem; color: var(--accent-secondary); margin-bottom: 1rem;"></i>
+                    <p style="color: var(--text-secondary); font-style: italic; line-height: 1.8; margin-bottom: 2rem;">
+                        "Dr. Monhollon and his staff are amazing—caring, compassionate, and so knowledgeable. My daughter was on and off bedridden with Lyme and co-infections. I was also very sick with Lyme and EBV. It was horrible. Now, we have our lives back and are moving toward good health thanks to their help every step of the way. We are continuing treatment there and even fly in from out of state. It is worth every dollar we spend."
+                    </p>
+                    <h4 style="color: var(--text-primary);">— Janet Hardwick</h4>
+                </div>
+                
+                <div class="glass-panel" style="padding: 3rem;">
+                    <i class="fa-solid fa-quote-left" style="font-size: 2rem; color: var(--accent-secondary); margin-bottom: 1rem;"></i>
+                    <p style="color: var(--text-secondary); font-style: italic; line-height: 1.8; margin-bottom: 2rem;">
+                        "If I could give more than 5 stars, I would. This place is outstanding, and Dr. Monhollon is a genius. He is able to figure out the root cause of both curable and incurable diseases and has the ability to get rid of them. My son was diagnosed with progressive MS... He figured out the treatments, supplements, and medicines my son needed to recover. Dr. Monhollon has an amazing staff."
+                    </p>
+                    <h4 style="color: var(--text-primary);">— Michelle Corasanti</h4>
+                </div>
+            </div>
+
+            <!-- FAQ Expansion -->
+            <div style="max-width: 800px; margin: 0 auto; margin-bottom: 6rem;" class="fade-up">
+                <h2 class="title-glow" style="text-align: center; font-size: 3rem; margin-bottom: 4rem;">Frequently Asked <span class="text-gradient">Questions</span></h2>
+                
+                <div class="glass-panel" style="padding: 2rem;">
+                    <details>
+                        <summary>What is functional medicine? <i class="fa-solid fa-chevron-down" style="color: var(--accent-primary);"></i></summary>
+                        <div class="faq-content">Functional medicine looks beyond symptoms to understand underlying factors that may be affecting your health. At Florida Integrative Medical Center, this approach is paired with personalized care plans, diagnostics, and ongoing support.</div>
+                    </details>
+                    <details>
+                        <summary>What services does FLIMC offer? <i class="fa-solid fa-chevron-down" style="color: var(--accent-primary);"></i></summary>
+                        <div class="faq-content">FLIMC offers primary care, IV and infusion therapies, and Wellness Week programs designed to support individualized health and wellness goals.</div>
+                    </details>
+                    <details>
+                        <summary>What are infusion therapies? <i class="fa-solid fa-chevron-down" style="color: var(--accent-primary);"></i></summary>
+                        <div class="faq-content">Infusion therapies deliver nutrients directly into the bloodstream for efficient absorption. At FLIMC, services include options such as Vitamin C, Myers' Cocktail, NAD+, and other customized nutrient blends based on individual needs.</div>
+                    </details>
+                    <details>
+                        <summary>What is Wellness Week? <i class="fa-solid fa-chevron-down" style="color: var(--accent-primary);"></i></summary>
+                        <div class="faq-content">Wellness Week is a 5-day intensive program that includes consultation, lab testing, diagnostics, customized infusion therapy, and personalized care planning.</div>
+                    </details>
+                    <details>
+                        <summary>Is IV therapy safe? <i class="fa-solid fa-chevron-down" style="color: var(--accent-primary);"></i></summary>
+                        <div class="faq-content">IV therapy is administered by trained medical professionals and guided by individual evaluation. Recommendations are made based on each patient's needs.</div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="contact" class="cta-section">
+        <div class="cta-glow"></div>
+        <div class="container cta-content fade-up">
+            <h2 class="title-glow">Ready For The <span class="text-gradient">Extraordinary?</span></h2>
+            <a href="mailto:Info@flimc.com" class="btn-primary" style="font-size: 1.1rem; padding: 1.2rem 3rem; display: inline-block; text-decoration: none;">Schedule Your Consultation</a>        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container fade-up">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 4rem; text-align: left;">
+                
+                <div>
+                    <img src="logo.png" alt="FLIMC" style="height: 100px; margin-bottom: 1.5rem;">
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Florida Integrative Medical Center provides natural supplements and holistic health solutions, supporting your wellness journey with science-backed care and integrative therapies.</p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--text-primary); margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px;">Contact Us</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1rem;"><i class="fa-solid fa-location-dot" style="color: var(--accent-primary); width: 20px;"></i> 2415 University Parkway, Suite 218<br>Sarasota, Florida 34243</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1rem;"><i class="fa-solid fa-phone" style="color: var(--accent-primary); width: 20px;"></i> (941) 955-6220</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;"><i class="fa-solid fa-envelope" style="color: var(--accent-primary); width: 20px;"></i> Info@flimc.com</p>
+                </div>
+
+                
+                
+            </div>
+            <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--glass-border); color: rgba(255, 255, 255, 0.7); font-size: 0.85rem; text-align: center;">
+                Copyright &copy; 2026 Florida Integrative Medical Center. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

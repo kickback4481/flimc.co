@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLIMC | Conditions We Treat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="site-nav scrolled" id="navbar" style="background: rgba(255,255,255,0.95); box-shadow: 0 4px 20px rgba(0,0,0,0.05);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="FLIMC Logo">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="conditions.html">Conditions</a>
+                <div class="dropdown">
+                    <a href="therapies.html">Therapies <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem; margin-left: 2px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="therapies.html">IV Nutrition</a>
+                        <a href="eboo.html">EBOO</a>
+                        <a href="eboo2.html">EBO2</a>
+                        <a href="therapies.html">Ozone Therapy</a>
+                        <a href="therapies.html">UBI</a>
+                    </div>
+                </div>
+                <a href="wellness.html">Wellness</a>
+                <a href="about.html">About</a>
+            
+                <a href="mailto:Info@flimc.com" class="btn-primary mobile-btn">Request Consultation</a>
+            </nav>
+            <div class="menu-toggle" onclick="toggleMobileMenu(this)">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <a href="mailto:Info@flimc.com" class="btn-primary">Request Consultation</a>
+        </div>
+    </header>
+
+    <div style="height: 120px;"></div>
+
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="title-glow">Conditions We <span class="text-gradient">Treat</span></h2>
+                <p style="color:var(--text-secondary); max-width: 800px; margin: 1rem auto 0; font-size: 1.1rem;">
+                    Many patients come to FLIMC seeking a more comprehensive evaluation of chronic symptoms and complex health concerns.
+                </p>
+            </div>
+            
+            <div class="services-grid fade-up" style="grid-template-columns: repeat(2, 1fr); gap: 3rem; margin-bottom: 4rem;">
+                <div class="glass-panel" style="padding: 3rem;">
+                    <h3 style="color: var(--accent-primary); margin-bottom: 1rem;"><i class="fa-solid fa-bug"></i> Lyme Disease & Tick-Borne Illnesses</h3>
+                    <p style="color: var(--text-secondary);">We utilize advanced SOT treatments, IV protocols, and comprehensive diagnostics to help patients find lasting relief from Lyme and co-infections.</p>
+                </div>
+                <div class="glass-panel" style="padding: 3rem;">
+                    <h3 style="color: var(--accent-primary); margin-bottom: 1rem;"><i class="fa-solid fa-battery-quarter"></i> Chronic Fatigue & Long COVID</h3>
+                    <p style="color: var(--text-secondary);">Targeting cellular energy and mitochondrial function to restore vitality and combat severe, ongoing fatigue.</p>
+                </div>
+                <div class="glass-panel" style="padding: 3rem;">
+                    <h3 style="color: var(--accent-primary); margin-bottom: 1rem;"><i class="fa-solid fa-house-crack"></i> Mold-Related Illness</h3>
+                    <p style="color: var(--text-secondary);">Identifying mycotoxin exposure and creating personalized detoxification pathways to clear the body of harmful environmental toxins.</p>
+                </div>
+                <div class="glass-panel" style="padding: 3rem;">
+                    <h3 style="color: var(--accent-primary); margin-bottom: 1rem;"><i class="fa-solid fa-dna"></i> Autoimmune Challenges</h3>
+                    <p style="color: var(--text-secondary);">Getting to the root cause of immune dysregulation through functional medicine, rather than just masking the symptoms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="contact" class="cta-section">
+        <div class="cta-glow"></div>
+        <div class="container cta-content fade-up">
+            <h2 class="title-glow">Ready For The <span class="text-gradient">Extraordinary?</span></h2>
+            <a href="mailto:Info@flimc.com" class="btn-primary" style="font-size: 1.1rem; padding: 1.2rem 3rem; display: inline-block; text-decoration: none;">Schedule Your Consultation</a>        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container fade-up">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 4rem; text-align: left;">
+                
+                <div>
+                    <img src="logo.png" alt="FLIMC" style="height: 100px; margin-bottom: 1.5rem;">
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Florida Integrative Medical Center provides natural supplements and holistic health solutions, supporting your wellness journey with science-backed care and integrative therapies.</p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--text-primary); margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px;">Contact Us</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1rem;"><i class="fa-solid fa-location-dot" style="color: var(--accent-primary); width: 20px;"></i> 2415 University Parkway, Suite 218<br>Sarasota, Florida 34243</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1rem;"><i class="fa-solid fa-phone" style="color: var(--accent-primary); width: 20px;"></i> (941) 955-6220</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;"><i class="fa-solid fa-envelope" style="color: var(--accent-primary); width: 20px;"></i> Info@flimc.com</p>
+                </div>
+
+                
+                
+            </div>
+            <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--glass-border); color: rgba(255, 255, 255, 0.7); font-size: 0.85rem; text-align: center;">
+                Copyright &copy; 2026 Florida Integrative Medical Center. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    <script>
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        });
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

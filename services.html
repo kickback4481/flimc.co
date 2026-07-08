@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLIMC | Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="site-nav scrolled" id="navbar" style="background: rgba(255,255,255,0.95); box-shadow: 0 4px 20px rgba(0,0,0,0.05);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="FLIMC Logo">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="conditions.html">Conditions</a>
+                <div class="dropdown">
+                    <a href="therapies.html">Therapies <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem; margin-left: 2px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="therapies.html">IV Nutrition</a>
+                        <a href="eboo.html">EBOO</a>
+                        <a href="eboo2.html">EBO2</a>
+                        <a href="therapies.html">Ozone Therapy</a>
+                        <a href="therapies.html">UBI</a>
+                    </div>
+                </div>
+                <a href="wellness.html">Wellness</a>
+                <a href="about.html">About</a>
+            
+                <a href="mailto:Info@flimc.com" class="btn-primary mobile-btn">Request Consultation</a>
+            </nav>
+            <div class="menu-toggle" onclick="toggleMobileMenu(this)">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <a href="mailto:Info@flimc.com" class="btn-primary">Request Consultation</a>
+        </div>
+    </header>
+
+    <div style="height: 120px;"></div>
+
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="title-glow">Our <span class="text-gradient">Services & Therapies</span></h2>
+            </div>
+            
+            <div class="services-grid" style="margin-bottom: 4rem;">
+                <div class="animated-border-box fade-up">
+                    <div class="animated-border-inner service-card">
+                        <img src="primary-care.jpeg" alt="Primary Care" class="service-img">
+                        <div class="service-overlay">
+                            <div class="service-content">
+                                <h3>Primary Care</h3>
+                                <p>Personalized health assessments tailored to your exact needs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up">
+                    <div class="animated-border-inner service-card">
+                        <img src="infusion-therapy.jpeg" alt="Infusion Therapies" class="service-img">
+                        <div class="service-overlay">
+                            <div class="service-content">
+                                <h3>Infusion Therapies</h3>
+                                <p>Premium IV nutrient blends including High-Dose Vitamin C.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up">
+                    <div class="animated-border-inner service-card">
+                        <img src="wellness-week.jpeg" alt="Wellness Week" class="service-img">
+                        <div class="service-overlay">
+                            <div class="service-content">
+                                <h3>Wellness Week</h3>
+                                <p>A comprehensive 5-day immersive program.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Therapies Grid -->
+            <div class="section-header fade-up" style="margin-top: 6rem; margin-bottom: 2rem;">
+                <h2 class="title-glow">Advanced <span class="text-gradient">Therapies</span></h2>
+                <div class="glass-panel" style="padding: 1.5rem; display: inline-block; margin-top: 2rem; border-color: rgba(4,59,142,0.1);">
+                    <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.9rem; max-width: 800px; text-align: left; margin: 0 auto;">
+                        <span style="color:var(--text-primary); font-weight:bold;">Note:</span> The therapies mentioned are considered investigational and are not intended to diagnose, treat, cure, or prevent any disease. Individual results vary. Consult with Dr. Monhollon or another qualified healthcare provider to determine appropriateness for your health concerns.
+                    </p>
+                </div>
+            </div>
+
+            <div class="services-grid" >
+                <div class="animated-border-box fade-up">
+                    <div class="animated-border-inner stat-card" style="padding: 2rem 1.5rem;">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary);">EBOO</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem;">EBOO is an advanced blood filtration and ozone-based wellness therapy that combines extracorporeal circulation, oxygenation, and medical-grade ozone administration to support overall health.</p>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up">
+                    <div class="animated-border-inner stat-card" style="padding: 2rem 1.5rem;">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary);">Ozone Therapy</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem;">Ozone therapy involves introducing ozone into the body with the intention of supporting oxygen levels and overall health. Harnessing the power of oxygen.</p>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up">
+                    <div class="animated-border-inner stat-card" style="padding: 2rem 1.5rem;">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary);">UBI Therapy</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem;">Ultraviolet Blood Irradiation (UBI) is a gentle, non-pharmaceutical therapy that exposes a small amount of your blood to ultraviolet light before reintroducing it into the body.</p>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up">
+                    <div class="animated-border-inner stat-card" style="padding: 2rem 1.5rem;">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary);">IV Nutrition</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem;">IV and injectable therapies deliver nutrients directly into your bloodstream for efficient absorption. Direct, 100% absorption of vital nutrients tailored to your biochemistry.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="contact" class="cta-section">
+        <div class="cta-glow"></div>
+        <div class="container cta-content fade-up">
+            <h2 class="title-glow">Ready For The <span class="text-gradient">Extraordinary?</span></h2>
+            <a href="mailto:Info@flimc.com" class="btn-primary" style="font-size: 1.1rem; padding: 1.2rem 3rem; display: inline-block; text-decoration: none;">Schedule Your Consultation</a>        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container fade-up">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 4rem; text-align: left;">
+                
+                <div>
+                    <img src="logo.png" alt="FLIMC" style="height: 100px; margin-bottom: 1.5rem;">
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Florida Integrative Medical Center provides natural supplements and holistic health solutions, supporting your wellness journey with science-backed care and integrative therapies.</p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--text-primary); margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px;">Contact Us</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1rem;"><i class="fa-solid fa-location-dot" style="color: var(--accent-primary); width: 20px;"></i> 2415 University Parkway, Suite 218<br>Sarasota, Florida 34243</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1rem;"><i class="fa-solid fa-phone" style="color: var(--accent-primary); width: 20px;"></i> (941) 955-6220</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;"><i class="fa-solid fa-envelope" style="color: var(--accent-primary); width: 20px;"></i> Info@flimc.com</p>
+                </div>
+
+                
+                
+            </div>
+            <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--glass-border); color: rgba(255, 255, 255, 0.7); font-size: 0.85rem; text-align: center;">
+                Copyright &copy; 2026 Florida Integrative Medical Center. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

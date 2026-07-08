@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLIMC | Home</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Premium Design System -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="site-nav" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="FLIMC Logo">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="conditions.html">Conditions</a>
+                <div class="dropdown">
+                    <a href="therapies.html">Therapies <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem; margin-left: 2px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="therapies.html">IV Nutrition</a>
+                        <a href="eboo.html">EBOO</a>
+                        <a href="eboo2.html">EBO2</a>
+                        <a href="therapies.html">Ozone Therapy</a>
+                        <a href="therapies.html">UBI</a>
+                    </div>
+                </div>
+                <a href="wellness.html">Wellness</a>
+                <a href="about.html">About</a>
+            
+                <a href="mailto:Info@flimc.com" class="btn-primary mobile-btn">Request Consultation</a>
+            </nav>
+            <div class="menu-toggle" onclick="toggleMobileMenu(this)">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <a href="mailto:Info@flimc.com" class="btn-primary">Request Consultation</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Video Background -->
+        <video id="hero-video" autoplay loop muted playsinline style="position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; width: auto; height: auto; transform: translate(-50%, -50%); z-index: 0; object-fit: cover; transition: opacity 1.5s ease-in-out;">
+            <source src="Water.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255,255,255,0.6); z-index: 1;"></div>
+        <div class="container" style="display: flex; justify-content: center; position: relative; z-index: 2;">
+            <div class="hero-content fade-up" style="text-align: center; display: flex; flex-direction: column; align-items: center; max-width: 800px;">
+                <div class="hero-badge" style="margin-bottom: 2rem;">Advanced Integrative Care</div>
+                <h1 class="title-glow">Elevate Your Health to the <span class="text-gradient">Extraordinary</span></h1>
+                <p style="margin-bottom: 2rem;">Experience the pinnacle of functional medicine. Tailored treatments, precision diagnostics, and a luxurious approach to lasting wellness.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="mailto:Info@flimc.com" class="btn-primary">Begin Your Journey</a>
+                    <a href="services.html" class="btn-secondary" style="background: transparent; color: var(--text-primary); border: 1px solid var(--text-secondary);">Explore Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats & Doctor Image Section -->
+    <section class="stats-overview-section" style="padding: 6rem 0; background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%); position: relative;">
+        <div class="container fade-up" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 4rem; align-items: center;">
+            
+            <!-- Left: 4 Points (2x2) -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <div style="background: #ffffff; padding: 2.5rem 1.5rem; text-align: center; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.04);">
+                    <div style="background: #e0f2fe; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto;">
+                        <i class="fa-solid fa-star" style="color: #0369a1; font-size: 1.5rem;"></i>
+                    </div>
+                    <h4 style="color: #0f172a; margin-bottom: 0.5rem; font-size: 1.1rem; font-weight: 700;">25+ Years</h4>
+                    <p style="color: #64748b; font-size: 0.9rem;">Of Excellence</p>
+                </div>
+                <div style="background: #ffffff; padding: 2.5rem 1.5rem; text-align: center; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.04);">
+                    <div style="background: #e0f2fe; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto;">
+                        <i class="fa-solid fa-vial" style="color: #0369a1; font-size: 1.5rem;"></i>
+                    </div>
+                    <h4 style="color: #0f172a; margin-bottom: 0.5rem; font-size: 1.1rem; font-weight: 700;">Premium IVs</h4>
+                    <p style="color: #64748b; font-size: 0.9rem;">Tailored Nutrients</p>
+                </div>
+                <div style="background: #ffffff; padding: 2.5rem 1.5rem; text-align: center; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.04);">
+                    <div style="background: #e0f2fe; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto;">
+                        <i class="fa-solid fa-shield-virus" style="color: #0369a1; font-size: 1.5rem;"></i>
+                    </div>
+                    <h4 style="color: #0f172a; margin-bottom: 0.5rem; font-size: 1.1rem; font-weight: 700;">Lyme Expertise</h4>
+                    <p style="color: #64748b; font-size: 0.9rem;">Advanced Protocols</p>
+                </div>
+                <div style="background: #ffffff; padding: 2.5rem 1.5rem; text-align: center; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.04);">
+                    <div style="background: #e0f2fe; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto;">
+                        <i class="fa-solid fa-bolt-lightning" style="color: #0369a1; font-size: 1.5rem;"></i>
+                    </div>
+                    <h4 style="color: #0f172a; margin-bottom: 0.5rem; font-size: 1.1rem; font-weight: 700;">NAD+ Therapy</h4>
+                    <p style="color: #64748b; font-size: 0.9rem;">Cellular Renewal</p>
+                </div>
+            </div>
+
+            <!-- Right: Image -->
+            <div class="animated-border-box floating">
+                <div class="animated-border-inner" style="padding: 1rem; background: #ffffff;">
+                    <img src="Doc-hero-cr-e1780680562826.png" alt="FLIMC Medical Expertise" style="width: 100%; border-radius: 16px; display: block; object-fit: cover;">
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Brief About Summary -->
+    <section class="about-section">
+        <div class="container about-grid">
+            <div class="animated-border-box fade-up floating">
+                <div class="animated-border-inner about-img-wrap" style="height:100%;">
+                    <img src="doctor-photo.jpg" alt="Dr. John Monhollon">
+                </div>
+            </div>
+            <div class="about-content fade-up">
+                <h2 class="title-glow">A Legacy of <span class="text-gradient">Trusted Care</span></h2>
+                <h3>Dr. John Monhollon, MD</h3>
+                <p>With over two decades of experience, Dr. M focuses on uncovering the underlying causes of complex health conditions.</p>
+                <a href="about.html" class="btn-secondary">Read Full Story <i class="fa-solid fa-arrow-right" style="margin-left: 10px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conditions & Approach -->
+    <section class="about-section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header fade-up" style="margin-bottom: 3rem;">
+                <h2 class="title-glow">Conditions We Commonly <span class="text-gradient">Evaluate</span></h2>
+                <p style="color:var(--text-secondary); max-width: 800px; margin: 1rem auto 0; font-size: 1.1rem;">
+                    Many patients come to Florida Integrative Medical Center seeking a more comprehensive evaluation of chronic symptoms and complex health concerns. Because every patient is unique, care recommendations are individualized based on medical history, clinical findings, diagnostic testing, and personal health goals.
+                </p>
+            </div>
+            
+            <div class="stats-grid fade-up" style="margin-top: 0; gap: 1.5rem;">
+                <div class="stat-card glass-panel" style="padding: 1.5rem;"><h4 style="color:var(--text-primary);"><i class="fa-solid fa-bug" style="color:var(--accent-secondary); margin-right:10px;"></i> Lyme Disease & Tick-Borne Illnesses</h4></div>
+                <div class="stat-card glass-panel" style="padding: 1.5rem;"><h4 style="color:var(--text-primary);"><i class="fa-solid fa-battery-quarter" style="color:var(--accent-secondary); margin-right:10px;"></i> Chronic Fatigue & Long COVID</h4></div>
+                <div class="stat-card glass-panel" style="padding: 1.5rem;"><h4 style="color:var(--text-primary);"><i class="fa-solid fa-shield-halved" style="color:var(--accent-secondary); margin-right:10px;"></i> Immune System Challenges</h4></div>
+                <div class="stat-card glass-panel" style="padding: 1.5rem;"><h4 style="color:var(--text-primary);"><i class="fa-solid fa-dna" style="color:var(--accent-secondary); margin-right:10px;"></i> Autoimmune-Related Symptoms</h4></div>
+                <div class="stat-card glass-panel" style="padding: 1.5rem;"><h4 style="color:var(--text-primary);"><i class="fa-solid fa-house-crack" style="color:var(--accent-secondary); margin-right:10px;"></i> Mold-Related Illness</h4></div>
+                <div class="stat-card glass-panel" style="padding: 1.5rem;"><h4 style="color:var(--text-primary);"><i class="fa-solid fa-leaf" style="color:var(--accent-secondary); margin-right:10px;"></i> Hormonal Imbalances & Aging</h4></div>
+            </div>
+
+            <div class="about-grid fade-up" style="margin-top: 6rem; align-items: flex-start;">
+                <div class="about-content">
+                    <h2 class="title-glow">Take Control of Your Health in <span class="text-gradient">3 Simple Steps</span></h2>
+                    
+                    <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 2rem;">
+                        <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                            <div style="background: var(--accent-primary); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">1</div>
+                            <div>
+                                <h4 style="color: var(--text-primary); margin-bottom: 0.5rem;">Request an Appointment Today</h4>
+                                <p style="color: var(--text-secondary); font-size: 0.95rem;">Speak with our care team in Sarasota about your health concerns.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                            <div style="background: var(--accent-primary); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">2</div>
+                            <div>
+                                <h4 style="color: var(--text-primary); margin-bottom: 0.5rem;">Receive a Personalized Health Plan</h4>
+                                <p style="color: var(--text-secondary); font-size: 0.95rem;">We develop a plan using diagnostics and natural health approaches tailored to your needs.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                            <div style="background: var(--accent-primary); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">3</div>
+                            <div>
+                                <h4 style="color: var(--text-primary); margin-bottom: 0.5rem;">Work Towards Improved Wellness</h4>
+                                <p style="color: var(--text-secondary); font-size: 0.95rem;">Our team supports you every step of the way as you pursue your health goals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass-panel" style="padding: 3rem;">
+                    <i class="fa-solid fa-quote-left" style="font-size: 2rem; color: var(--accent-secondary); margin-bottom: 1rem;"></i>
+                    <p style="color: var(--text-secondary); font-style: italic; line-height: 1.8; margin-bottom: 2rem;">
+                        "I had been dealing with Lyme, mold toxicity, severe immune dysregulation, and tissue degeneration. I discovered FLIMC... The person who attended me was kind, patient, and spent over 20 minutes discussing my situation. Eventually, I chose to do Ozone EBOO therapy. Everyone at FLIMC is friendly, caring, and focused on safety. I highly encourage anyone with complex chronic illnesses to reach out."
+                    </p>
+                    <h4 style="color: var(--text-primary);">— Prince Matharu</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EBOO Comparison Banner -->
+    <section class="eboo-banner fade-up" style="padding: 6rem 0; background: var(--glass-bg); position: relative; overflow: hidden; border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+        <div class="container" style="position: relative; z-index: 2;">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h3 style="color: rgba(255, 255, 255, 0.7); font-size: 1rem; text-transform: uppercase; letter-spacing: 2px;">What is the difference between</h3>
+                <h2 class="title-glow" style="font-size: 3.5rem; margin-top: 0.5rem;"><span class="text-gradient">EBOO</span> and <span class="text-gradient">EBO₂</span></h2>
+            </div>
+            
+            <div class="glass-panel fade-up" style="margin: 0 auto 3rem auto; max-width: 900px; text-align: center; padding: 1.5rem; background: rgba(255, 255, 255, 0.03);">
+                <img src="diff.jpeg" alt="EBOO vs EBO2 Comparison" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; margin-bottom: 3rem;">
+                <!-- EBOO Column -->
+                <div class="glass-panel" style="padding: 3rem; background: linear-gradient(180deg, rgba(4,59,142,0.02) 0%, rgba(4,59,142,0.05) 100%);">
+                    <h3 style="color: var(--accent-primary); font-size: 1.8rem; margin-bottom: 0.5rem; text-align: center;">EBOO</h3>
+                    <p style="color: var(--text-secondary); text-align: center; font-size: 0.85rem; font-weight: 600; margin-bottom: 2rem; line-height: 1.5;">NEXT LEVEL IMMUNE SUPPORT<br>Extracorporeal Blood Oxygenation and Ozonation</p>
+                    <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 1rem;">
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-secondary); margin-top: 4px;"></i> Combines advanced oxygenation and ozonation</li>
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-secondary); margin-top: 4px;"></i> Supports circulation and cellular wellness</li>
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-secondary); margin-top: 4px;"></i> Promotes a balanced immune response</li>
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-secondary); margin-top: 4px;"></i> Encourages the body's natural detox pathways</li>
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-secondary); margin-top: 4px;"></i> Comprehensive, whole-blood wellness support</li>
+                    </ul>
+                </div>
+                
+                <!-- EBO2 Column -->
+                <div class="glass-panel" style="padding: 3rem; background: linear-gradient(180deg, rgba(14,165,233,0.02) 0%, rgba(14,165,233,0.05) 100%);">
+                    <h3 style="color: var(--accent-secondary); font-size: 1.8rem; margin-bottom: 0.5rem; text-align: center;">EBO₂</h3>
+                    <p style="color: var(--text-secondary); text-align: center; font-size: 0.85rem; font-weight: 600; margin-bottom: 2rem; line-height: 1.5;">THE NEXT EVOLUTION IN BLOOD WELLNESS</p>
+                    <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 1rem;">
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-primary); margin-top: 4px;"></i> Focuses on oxygen optimization</li>
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-primary); margin-top: 4px;"></i> Supports healthy circulation and energy</li>
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-primary); margin-top: 4px;"></i> Enhances oxygen delivery throughout the body</li>
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-primary); margin-top: 4px;"></i> Encourages overall vitality and wellness</li>
+                        <li style="display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary);"><i class="fa-solid fa-circle-check" style="color: var(--accent-primary); margin-top: 4px;"></i> Advanced support for everyday stress and recovery</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div style="text-align: center; background: rgba(255,255,255,0.8); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--glass-border); box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
+                <p style="color: var(--text-primary); font-weight: 600; margin: 0; letter-spacing: 1px;">BOTH THERAPIES ARE DESIGNED TO SUPPORT YOUR BODY.<br><span style="color: var(--accent-primary);">YOUR WELLNESS. YOUR WAY.</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header fade-up" style="margin-bottom: 4rem; text-align: center;">
+                <h2 class="title-glow">Our <span class="text-gradient">Services & Therapies</span></h2>
+                <p style="color:var(--text-secondary); max-width: 600px; margin: 1rem auto 0; font-size: 1.1rem;">Bespoke medical services crafted to transform your well-being.</p>
+            </div>
+            
+            <div class="services-grid" style="margin-bottom: 6rem;">
+                <div class="animated-border-box fade-up">
+                    <div class="animated-border-inner service-card">
+                        <img src="primary-care.jpeg" alt="Primary Care" class="service-img">
+                        <div class="service-overlay">
+                            <div class="service-content">
+                                <h3>Primary Care</h3>
+                                <p>Personalized health assessments tailored to your exact needs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up" style="transition-delay: 100ms;">
+                    <div class="animated-border-inner service-card">
+                        <img src="infusion-therapy.jpeg" alt="Infusion Therapies" class="service-img">
+                        <div class="service-overlay">
+                            <div class="service-content">
+                                <h3>Infusion Therapies</h3>
+                                <p>Premium IV nutrient blends including High-Dose Vitamin C.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up" style="transition-delay: 200ms;">
+                    <div class="animated-border-inner service-card">
+                        <img src="wellness-week.jpeg" alt="Wellness Week" class="service-img">
+                        <div class="service-overlay">
+                            <div class="service-content">
+                                <h3>Wellness Week</h3>
+                                <p>A comprehensive 5-day immersive program.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header fade-up" style="margin-top: 6rem; margin-bottom: 2rem; text-align: center;">
+                <h2 class="title-glow">Advanced <span class="text-gradient">Therapies</span></h2>
+            </div>
+
+            <div class="services-grid" >
+                <div class="animated-border-box fade-up">
+                    <div class="animated-border-inner stat-card" style="padding: 2rem 1.5rem; text-align: center;">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary);">EBOO</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem;">EBOO is an advanced blood filtration and ozone-based wellness therapy.</p>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up" style="transition-delay: 100ms;">
+                    <div class="animated-border-inner stat-card" style="padding: 2rem 1.5rem; text-align: center;">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary);">Ozone Therapy</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem;">Ozone therapy involves introducing ozone into the body for overall health.</p>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up" style="transition-delay: 200ms;">
+                    <div class="animated-border-inner stat-card" style="padding: 2rem 1.5rem; text-align: center;">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary);">UBI Therapy</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem;">Ultraviolet Blood Irradiation (UBI) is a gentle, non-pharmaceutical therapy.</p>
+                    </div>
+                </div>
+                <div class="animated-border-box fade-up" style="transition-delay: 300ms;">
+                    <div class="animated-border-inner stat-card" style="padding: 2rem 1.5rem; text-align: center;">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary);">IV Nutrition</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem;">IV and injectable therapies deliver nutrients directly into your bloodstream.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 4rem;" class="fade-up">
+                <a href="services.html" class="btn-secondary">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="contact" class="cta-section">
+        <div class="cta-glow"></div>
+        <div class="container cta-content fade-up">
+            <h2 class="title-glow">Ready For The <span class="text-gradient">Extraordinary?</span></h2>
+            <a href="mailto:Info@flimc.com" class="btn-primary" style="font-size: 1.1rem; padding: 1.2rem 3rem; display: inline-block; text-decoration: none;">Schedule Your Consultation</a>        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container fade-up">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 4rem; text-align: left;">
+                
+                <div>
+                    <img src="logo.png" alt="FLIMC" style="height: 100px; margin-bottom: 1.5rem;">
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Florida Integrative Medical Center provides natural supplements and holistic health solutions, supporting your wellness journey with science-backed care and integrative therapies.</p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--text-primary); margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px;">Contact Us</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1rem;"><i class="fa-solid fa-location-dot" style="color: var(--accent-primary); width: 20px;"></i> 2415 University Parkway, Suite 218<br>Sarasota, Florida 34243</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1rem;"><i class="fa-solid fa-phone" style="color: var(--accent-primary); width: 20px;"></i> (941) 955-6220</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;"><i class="fa-solid fa-envelope" style="color: var(--accent-primary); width: 20px;"></i> Info@flimc.com</p>
+                </div>
+
+                
+                
+            </div>
+            <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--glass-border); color: rgba(255, 255, 255, 0.7); font-size: 0.85rem; text-align: center;">
+                Copyright &copy; 2026 Florida Integrative Medical Center. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+            <script>
+        function toggleMobileMenu(el) {
+            document.getElementById('navLinks').classList.toggle('active');
+            const icon = el.querySelector('i');
+            if(icon.classList.contains('fa-bars')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+                icon.style.transform = "rotate(90deg)";
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+                icon.style.transform = "rotate(0deg)";
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Fade-up Animation Observer
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+            // Hero Video Looping Fade Fix
+            const video = document.getElementById('hero-video');
+            if (video) {
+                const fadeDuration = 1.5;
+                let fadingOut = false;
+                video.addEventListener('timeupdate', () => {
+                    if (video.duration > 0) {
+                        const timeRemaining = video.duration - video.currentTime;
+                        if (timeRemaining <= fadeDuration && !fadingOut) {
+                            fadingOut = true;
+                            video.style.opacity = '0';
+                        } else if (timeRemaining > fadeDuration && video.currentTime <= fadeDuration && fadingOut) {
+                            fadingOut = false;
+                            video.style.opacity = '1';
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
